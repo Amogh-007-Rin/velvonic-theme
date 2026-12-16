@@ -1,11 +1,21 @@
 # Velvonic Theme for Zed
 
-A low-glare dark theme extension for [Zed](https://zed.dev/) combining **Cursor Dark's** neutral charcoal workbench surfaces (`#141414` / `#181818` / `#1f1f1f`) with **Binaryify One Dark Pro's** high-contrast syntax highlighting.
+**Velvonic Theme** is a low-glare dark theme extension for [Zed](https://zed.dev/) built on neutral charcoal workbench surfaces (`#141414` / `#181818` / `#1f1f1f`), crisp hairline borders (`#2b2b2b`), and a high-contrast, One Dark Pro-inspired Tree-sitter syntax palette.
 
 ## Variants Included
 
-1. **Velvonic Theme** — Classic One Dark Pro syntax where local variables are coral red (`#e06c75`), faithful to Binaryify's signature palette.
+1. **Velvonic Theme** — Classic coral-red (`#e06c75`) local variables paired with warm amber types, soft green strings, sky-blue functions, and violet keywords.
 2. **Velvonic Theme (Balanced)** — Identical neutral-charcoal UI with neutral ivory (`#abb2bf`) local variables and coral-red (`#e06c75`) properties, tags, and parameters for lower visual noise in dense TypeScript and Rust codebases.
+
+## Highlights
+
+- **True neutral charcoal chrome:** Eliminates blue/slate tint across the title bar, panels, tabs, and status bar (`#141414`) while keeping the active editor and integrated terminal slightly lifted (`#181818`).
+- **Accessible contrast:** All primary syntax tokens meet WCAG AA (`>= 4.5:1`) contrast against the `#181818` editor background.
+- **Full Zed coverage:** Complete styling for Tree-sitter syntax captures (42+ tokens), integrated terminal ANSI palette, Git/VCS diff & file status indicators, diagnostics, indent/wrap guides, and multiplayer cursors.
+
+## Screenshots
+
+<!-- Add screenshots of Velvonic Theme in Zed (TypeScript/Rust syntax, file tree, and integrated terminal) -->
 
 ## Color Palette
 
@@ -20,7 +30,7 @@ A low-glare dark theme extension for [Zed](https://zed.dev/) combining **Cursor 
 | Hairline Borders | `#2b2b2b` | Panel dividers and pane borders |
 | Focus Accent | `#4d93f8` / `#61afef` | Focused borders, active text, and icon accents |
 
-### Syntax Highlighting (One Dark Pro)
+### Syntax Highlighting
 
 | Semantic Role | Hex | Contrast vs `#181818` |
 | :--- | :--- | :--- |
@@ -67,6 +77,8 @@ For the richest semantic differentiation across TypeScript, Rust, and Python alo
   "semantic_tokens": "combined"
 }
 ```
+
+Use `"Velvonic Theme (Balanced)"` instead if you prefer ivory local variables.
 
 ## Validation
 
