@@ -1,0 +1,7 @@
+id = "velvonic-theme"
+name = "Velvonic Theme"
+version = "0.1.0"
+schema_version = 1
+authors = ["Amogh Dath <amoghdath233@gmail.com>"]
+description = "Cursor's neutral charcoal dark UI paired with classic One Dark Pro syntax highlighting for Zed."
+repository = "https://github.com/Amogh-007-Rin/velvonic-theme"
